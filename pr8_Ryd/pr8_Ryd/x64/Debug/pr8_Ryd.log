@@ -1,0 +1,3 @@
+﻿  pr8_Ryd.cpp
+C:\Users\st310-04\Desktop\pr8_Ryd\pr8_Ryd\pr8_Ryd.cpp(48,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  pr8_Ryd.vcxproj -> C:\Users\st310-04\Desktop\pr8_Ryd\x64\Debug\pr8_Ryd.exe
